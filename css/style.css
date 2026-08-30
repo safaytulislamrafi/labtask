@@ -1,0 +1,56 @@
+/* PremiumHub - shared styles for the student project */
+:root { --ink: #17213c; --primary: #5b4bdf; --purple: #7c3aed; --soft: #f6f7ff; --muted: #667085; }
+* { box-sizing: border-box; }
+body { color: var(--ink); font-family: "Segoe UI", Arial, sans-serif; background: #fff; }
+.navbar { background: rgba(255,255,255,.96); box-shadow: 0 2px 18px rgba(28,39,76,.06); }
+.navbar-brand { color: var(--primary) !important; font-size: 1.45rem; letter-spacing: -.5px; }
+.nav-link { color: #46516d !important; font-weight: 600; margin: 0 .2rem; }
+.nav-link:hover, .nav-link.active { color: var(--primary) !important; }
+.nav-link.active { background: #eeecff; border-radius: .6rem; }
+.hero { background: radial-gradient(circle at 85% 20%, #b9aeff 0, transparent 28%), linear-gradient(135deg, #17153d, #4a3bbe 58%, #8b5cf6); color: #fff; padding: 7rem 0 6rem; overflow: hidden; }
+.hero h1 { font-size: clamp(2.35rem, 5vw, 4.3rem); font-weight: 800; line-height: 1.08; letter-spacing: -1.5px; }
+.hero p { color: #e5e2ff; font-size: 1.1rem; max-width: 560px; }
+.eyebrow { color: #c9c3ff; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.hero-card { background: rgba(255,255,255,.13); border: 1px solid rgba(255,255,255,.22); border-radius: 1.4rem; backdrop-filter: blur(8px); padding: 1.7rem; }
+.mini-icon, .service-icon { display: inline-flex; align-items: center; justify-content: center; border-radius: 1rem; }
+.mini-icon { width: 48px; height: 48px; background: #fff; color: var(--primary); font-size: 1.4rem; }
+.service-icon { width: 55px; height: 55px; background: #eeecff; color: var(--primary); font-size: 1.55rem; }
+.section-space { padding: 5.5rem 0; }
+.section-label { color: var(--primary); font-size: .78rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.section-title { font-size: clamp(1.8rem, 3vw, 2.7rem); font-weight: 800; letter-spacing: -.8px; }
+.text-muted-custom { color: var(--muted); }
+.card { border: 1px solid #eaecf5; border-radius: 1.1rem; }
+.service-card, .feature-card { height: 100%; transition: transform .2s ease, box-shadow .2s ease; }
+.service-card:hover, .feature-card:hover { transform: translateY(-5px); box-shadow: 0 1rem 2rem rgba(43, 39, 103, .10) !important; }
+.service-card .card-body { padding: 1.6rem; }
+.package-meta { background: #f7f7fb; border-radius: .75rem; padding: .8rem; font-size: .84rem; }
+.price { color: var(--primary); font-size: 1.75rem; font-weight: 800; }
+.btn-primary { background: var(--primary); border-color: var(--primary); font-weight: 600; }
+.btn-primary:hover { background: #4637be; border-color: #4637be; }
+.btn-outline-primary { border-color: var(--primary); color: var(--primary); font-weight: 600; }
+.btn-outline-primary:hover { background: var(--primary); border-color: var(--primary); }
+.soft-section { background: var(--soft); }
+.feature-card { padding: 1.7rem; background: #fff; }
+.feature-card i { color: var(--primary); font-size: 1.7rem; }
+.stat-card { padding: 1.5rem; border-radius: 1rem; background: #fff; box-shadow: 0 .5rem 1.5rem rgba(43, 39, 103, .07); }
+.stat-number { color: var(--primary); font-size: 2rem; font-weight: 800; }
+.pricing-card { height: 100%; padding: 2rem; }
+.pricing-card.featured { background: linear-gradient(155deg, #4f3fce, #7455e9); border: 0; color: #fff; box-shadow: 0 1rem 2rem rgba(91,75,223,.25); transform: translateY(-10px); }
+.pricing-card.featured .text-muted-custom, .pricing-card.featured .price { color: #fff; }
+.pricing-card.featured .list-group-item { background: transparent; color: #fff; border-color: rgba(255,255,255,.2); }
+.pricing-card.featured .btn { background: #fff; border-color: #fff; color: var(--primary); }
+.check { color: #22a06b; }
+.featured .check { color: #bdf5d8; }
+.table { --bs-table-bg: transparent; }
+.table thead th { background: #eceaff; color: var(--primary); border: 0; }
+.contact-panel { background: linear-gradient(150deg, #1d194c, #4c3bc0); color: #fff; border-radius: 1.25rem; padding: 2.2rem; height: 100%; }
+.contact-panel a { color: #fff; text-decoration: none; }
+.contact-item { border-bottom: 1px solid rgba(255,255,255,.18); padding: 1rem 0; }
+.contact-item:last-child { border: 0; }
+.form-control { padding: .75rem .9rem; border-color: #dce0ed; }
+.form-control:focus { border-color: #8b7ff0; box-shadow: 0 0 0 .2rem rgba(91,75,223,.15); }
+.footer { background: #151431; color: #c4c4d5; }
+.footer .brand { color: #fff; font-weight: 800; font-size: 1.35rem; }
+.footer a { color: #c4c4d5; text-decoration: none; }
+.footer a:hover { color: #fff; }
+@media (max-width: 991.98px) { .navbar-nav { padding-top: .75rem; } .nav-link { padding-left: .7rem !important; } .hero { padding: 5.5rem 0; } .pricing-card.featured { transform: none; } }
